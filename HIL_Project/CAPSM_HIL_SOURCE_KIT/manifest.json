@@ -1,0 +1,122 @@
+[
+  {
+    "id": "01",
+    "repository": "DESL-EPFL/IEEE-39-bus-power-system",
+    "url": "https://github.com/DESL-EPFL/IEEE-39-bus-power-system",
+    "platform": "OPAL-RT",
+    "license_status": "No license confirmed",
+    "notes": "Legacy R2015a SP1; model.zip; ARTEMIS"
+  },
+  {
+    "id": "02",
+    "repository": "DESL-EPFL/IEEE-39-bus-4WG-power-system",
+    "url": "https://github.com/DESL-EPFL/IEEE-39-bus-4WG-power-system",
+    "platform": "OPAL-RT lineage",
+    "license_status": "No license confirmed",
+    "notes": "Four wind farms; model.zip; Initialization.pdf"
+  },
+  {
+    "id": "03",
+    "repository": "Xiaoyang-Wang-TAMU/Unified_GFM_and_GFL_Testcases",
+    "url": "https://github.com/Xiaoyang-Wang-TAMU/Unified_GFM_and_GFL_Testcases",
+    "platform": "Simulink / PLECS RT Box",
+    "license_status": "MIT",
+    "notes": "R2024a; IEEE39 GFM/GFL; separate PLECS HIL"
+  },
+  {
+    "id": "04",
+    "repository": "PowerSystemsHIL/EPHCC",
+    "url": "https://github.com/PowerSystemsHIL/EPHCC",
+    "platform": "OPAL-RT",
+    "license_status": "MIT",
+    "notes": "Legacy controller HIL; component libraries"
+  },
+  {
+    "id": "05",
+    "repository": "mathworks/Simscape_Electrical_Support_Library",
+    "url": "https://github.com/mathworks/Simscape_Electrical_Support_Library",
+    "platform": "Speedgoat",
+    "license_status": "Review license.txt",
+    "notes": "R2025b+; 30/57/118 bus; 57-bus real-time example"
+  },
+  {
+    "id": "06",
+    "repository": "Alec-Ben/Hardware-In-The-Loop-For-Grid-Resilience-Public",
+    "url": "https://github.com/Alec-Ben/Hardware-In-The-Loop-For-Grid-Resilience-Public",
+    "platform": "OPAL-RT / Arduino",
+    "license_status": "No license confirmed",
+    "notes": "SIL/CHIL; RT-LAB"
+  },
+  {
+    "id": "07",
+    "repository": "JunZhang111/HIL_Microgrid_OPAL-RT",
+    "url": "https://github.com/JunZhang111/HIL_Microgrid_OPAL-RT",
+    "platform": "OPAL-RT",
+    "license_status": "No license confirmed",
+    "notes": "Documentation; model availability unconfirmed"
+  },
+  {
+    "id": "08",
+    "repository": "StratakisStavros/grid-connected-pv-mppt",
+    "url": "https://github.com/StratakisStavros/grid-connected-pv-mppt",
+    "platform": "Typhoon HIL",
+    "license_status": "MIT",
+    "notes": "PV MPPT; reported HIL experiments"
+  },
+  {
+    "id": "09",
+    "repository": "imranmehdi5511/EMT-Microgrid-MATLAB",
+    "url": "https://github.com/imranmehdi5511/EMT-Microgrid-MATLAB",
+    "platform": "Simulink",
+    "license_status": "No license confirmed",
+    "notes": "Desktop EMT; real-time capability claimed"
+  },
+  {
+    "id": "10",
+    "repository": "typhoon-hil/model-converter",
+    "url": "https://github.com/typhoon-hil/model-converter",
+    "platform": "Typhoon HIL",
+    "license_status": "MIT",
+    "notes": "Converter, not benchmark"
+  },
+  {
+    "id": "11",
+    "repository": "DESL-EPFL/Extension-of-the-IEEE-39-bus-Test-Networkfor-the-Study-of-Fundamental-Dynamicsof-Modern-Power-System",
+    "url": "https://github.com/DESL-EPFL/Extension-of-the-IEEE-39-bus-Test-Networkfor-the-Study-of-Fundamental-Dynamicsof-Modern-Power-System",
+    "platform": "Simulink",
+    "license_status": "No license confirmed",
+    "notes": "Low-inertia benchmark; HIL unconfirmed"
+  },
+  {
+    "id": "12",
+    "repository": "Xiaoyang-Wang-TAMU/IEEE39BusSystemwithIBR",
+    "url": "https://github.com/Xiaoyang-Wang-TAMU/IEEE39BusSystemwithIBR",
+    "platform": "Simulink",
+    "license_status": "No license confirmed",
+    "notes": "R2024a; 4 GFM + 6 GFL; HIL unconfirmed"
+  },
+  {
+    "id": "13",
+    "repository": "ALSETLab/pvmodel2020",
+    "url": "https://github.com/ALSETLab/pvmodel2020",
+    "platform": "OPAL-RT / Typhoon",
+    "license_status": "GPL-3.0",
+    "notes": "PV models; retain license"
+  },
+  {
+    "id": "14",
+    "repository": "jonlesage/EMT-Microgrid",
+    "url": "https://github.com/jonlesage/EMT-Microgrid",
+    "platform": "Simulink",
+    "license_status": "No license confirmed",
+    "notes": "Related to repository 09; desktop EMT"
+  },
+  {
+    "id": "15",
+    "repository": "PowerSystemsHIL/HIL_2015_Symposium",
+    "url": "https://github.com/PowerSystemsHIL/HIL_2015_Symposium",
+    "platform": "OPAL-RT",
+    "license_status": "MIT",
+    "notes": "Historical controller HIL; related to EPHCC"
+  }
+]
