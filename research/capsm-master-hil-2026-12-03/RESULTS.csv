@@ -1,0 +1,35 @@
+phase,scope,metric,arm,value,unit,classification
+I,case9 G14-A,median paired cost delta vs greedy,beam,-4.549,cost,confirmatory historical
+I,case9 G14-A,median paired cost delta vs greedy,S1,-4.202,cost,confirmatory historical
+I,case39 G14-A,median paired cost delta vs greedy,beam,-21.671,cost,confirmatory historical
+I,case39 G14-A,median paired cost delta vs greedy,S1,-18.183,cost,confirmatory historical
+II,case9 development,median family mean cost,ACOPF,10.68,cost,development
+II,case9 development,median family mean cost,beam,16.09,cost,development
+II,case9 development,median family mean cost,S1,17.98,cost,development
+II,case9 development,median family mean cost,greedy,36.22,cost,development
+II,case39 development,median family mean cost,ACOPF,165.37,cost,development
+II,case39 development,median family mean cost,beam,155.61,cost,development
+II,case39 development,median family mean cost,S1,156.94,cost,development
+II,case39 development,median family mean cost,greedy,178.51,cost,development
+III,case118 pilot,median family mean cost,ACOPF,391,cost,development
+III,case118 pilot,median family mean cost,greedy,425.03,cost,development
+III,case9 budget4,median episode cost,OPF-first,12.53,cost,development
+III,case9 budget4,median episode cost,confidence,14.71,cost,development
+III,case9 budget4,median episode cost,learned gate,27.05,cost,development
+IV,8 episode tournament,median episode cost,greedy,425.42,cost,development
+IV,8 episode tournament,median episode cost,B_AC_IV,369.18,cost,development
+IV,8 episode tournament,median episode cost,S1_gnn,418.78,cost,development
+IV,8 episode tournament,median episode cost,S1_residual,33112.06,cost,development
+IV,8 episode tournament,median episode cost,CAPSM,417.25,cost,development
+IV,8 episode tournament,P95 latency,greedy,0.1,ms,development
+IV,8 episode tournament,P95 latency,B_AC_IV,9007,ms,development
+IV,8 episode tournament,P95 latency,S1_gnn,0.7,ms,development
+IV,8 episode tournament,P95 latency,S1_residual,0.3,ms,development
+IV,8 episode tournament,P95 latency,CAPSM,96.3,ms,development
+IV,8 episode tournament,family mean cost,greedy,447.37,cost,development
+IV,8 episode tournament,family mean cost,B_AC_IV,393.92,cost,development
+IV,8 episode tournament,family mean cost,S1_gnn,439.82,cost,development
+IV,8 episode tournament,family mean cost,S1_residual,30667.44,cost,development
+IV,8 episode tournament,family mean cost,CAPSM,439.46,cost,development
+IV,physics model,voltage prediction MAE,AC residual,0.0014,pu,development
+IV,physics model,gradient relative error,AC residual,0.00063,ratio,development
